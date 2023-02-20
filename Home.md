@@ -8,13 +8,9 @@
 | | | | | | |
 | | | | | | |
 
-### い
-いいい
-### ろ
-ううう
-### は
-えええ
-## 見出し2
-おおお
+### 誤植
+
+[第1版](https://github.com/iiduka-researches/aco/wiki/Hydrogen)
+
 ## 見出し3
 かかか
