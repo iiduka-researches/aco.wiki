@@ -8,9 +8,11 @@
 | | | | | | |
 | | | | | | |
 
-### 誤植
+## 誤植
 
-[第1版](https://github.com/iiduka-researches/aco/wiki/Hydrogen)
+* [第1版](https://github.com/iiduka-researches/aco/wiki/Hydrogen)
+* a
+* b
 
 ## 見出し3
 かかか
