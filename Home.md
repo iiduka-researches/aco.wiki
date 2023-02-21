@@ -17,12 +17,12 @@
 |137| +4,+5 | $\mu > 1$ と $\tau + \mu < 2$ | $\mu \geq 1$ と $\tau + \mu \leq 2$ | 証明をするうえで影響はない |
 |137| -9 | minimization) | minimization problem) | - |
 |154| (6.48) | $-\frac{w_i x^{1-p_i}}{1 - p_i}$ | $\frac{w_i x^{1-p_i}}{1 - p_i}$ | - |
-|170| -3 | $S(x_k)\Vert$ | $S(x_k)\Vert^2$ | - |
+|170| -3 | $S(\boldsymbol{x}_k)\Vert$ | $S(\boldsymbol{x}_k)\Vert^2$ | - |
 |191| +12 | 式(8.2) | (8.2) | - |
 |197| +6 | $\leq$ | $=$ | - |
 |197| +7 | $a \leq 1$ | $a < 1$ | $a=1$のときは収束しないため |
 |219| -8 | A.6.3 | A.6 | 他と統一させる |
-|228| +2 | $\langle \nabla f(x),y-x \rangle$ | $\langle \nabla f(x),y-x \rangle_2$ | - |
+|228| +2 | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle$ | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle_2$ | - |
 
 
 ## 誤植
