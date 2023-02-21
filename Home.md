@@ -34,8 +34,6 @@
 ## 正誤表
 
 * [第1版](https://github.com/iiduka-researches/aco/wiki/Hydrogen)
-* a
-* b
+* [第2版]
 
-## 見出し3
-かかか
+
