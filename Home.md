@@ -26,7 +26,7 @@
 |257| -10 | 定理 5.5.1 | 定理 5.5.3 | - |
 |259| -8 | $\Delta \in \mathbb{N}$ | $\Delta \geq 1$ | - |
 
-## 誤植
+## 正誤表
 
 * [第1版](https://github.com/iiduka-researches/aco/wiki/Hydrogen)
 * a
