@@ -15,7 +15,7 @@
 |135| +6 | $\mu > 1$ と $\tau + \mu < 2$ | $\mu \geq 1$ と $\tau + \mu \leq 2$ | 証明をするうえで影響はない |
 |136| +11,+12 | $\mu > 1$ と $\tau + \mu < 2$ | $\mu \geq 1$ と $\tau + \mu \leq 2$ | 証明をするうえで影響はない |
 |137| +4,+5 | $\mu > 1$ と $\tau + \mu < 2$ | $\mu \geq 1$ と $\tau + \mu \leq 2$ | 証明をするうえで影響はない |
-|137| +9 | minimization) | minimization problem) | - |
+|137| -9 | minimization) | minimization problem) | - |
 |154| (6.48) | $-\frac{w_i x^{1-p_i}}{1 - p_i}$ | $\frac{w_i x^{1-p_i}}{1 - p_i}$ | - |
 |170| -3 | $S(x_k)\Vert$ | $S(x_k)\Vert^2$ | - |
 |191| +12 | 式(8.2) | (8.2) | - |
