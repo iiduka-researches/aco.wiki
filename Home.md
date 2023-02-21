@@ -26,7 +26,7 @@
 |257| -10 | 定理 5.5.1 | 定理 5.5.3 | - |
 |259| -8 | $\Delta \in \mathbb{N}$ | $\Delta \geq 1$ | - |
 |265| +2 | $\langle \nabla f_0 (\boldsymbol{x}^\star), \boldsymbol{x}_k - \boldsymbol{x}^\star \rangle$ | $\langle \nabla f_0 (\boldsymbol{x}^\star),\boldsymbol{x}^\star - \boldsymbol{x}_k \rangle$ | 証明をするうえで影響はない |
-|287| -2 | $\sum_{i=1}^d$ | $\sum_{i\in [d]}$ | 表記を統一 |
+|287| -2 | $$\sum_{i=1}^d$$ | $\sum_{i\in [d]}$ | 表記を統一 |
 
 
 ## 正誤表
