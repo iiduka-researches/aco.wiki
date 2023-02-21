@@ -1,6 +1,6 @@
 # [Home](https://github.com/iiduka-researches/aco/wiki)
 
-## 誤植表
+## 正誤表
 * [第1版](https://github.com/iiduka-researches/aco/wiki/Hydrogen)
 * [第2版](https://github.com/iiduka-researches/aco/wiki/Helium)
 * [第3版](https://github.com/iiduka-researches/aco/wiki/Lithium)
