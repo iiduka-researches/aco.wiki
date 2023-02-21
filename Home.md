@@ -23,7 +23,7 @@
 |197| +7 | $a \leq 1$ | $a < 1$ | $a=1$のときは収束しないため |
 |219| -8 | A.6.3 | A.6 | 他と統一させる |
 |228| +2 | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle$ | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle_2$ | - |
-
+|257| -10 | 定理 5.5.1 | 定理 5.5.3 | - |
 
 ## 誤植
 
