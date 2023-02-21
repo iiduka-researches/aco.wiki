@@ -25,6 +25,8 @@
 |228| +2 | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle$ | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle_2$ | - |
 |257| -10 | 定理 5.5.1 | 定理 5.5.3 | - |
 |259| -8 | $\Delta \in \mathbb{N}$ | $\Delta \geq 1$ | - |
+|265| +2 | $\langle \nabla f_0 (\boldsymbol{x}^\star), \boldsymbol{x}_k - \boldsymbol{x}^\star \rangle$ | $\langle \nabla f_0 (\boldsymbol{x}^\star),\boldsymbol{x}^\star - \boldsymbol{x}_k \rangle$ | 証明をするうえで影響はない |
+
 
 ## 正誤表
 
