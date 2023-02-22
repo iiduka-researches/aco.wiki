@@ -29,9 +29,5 @@
 |287| -2 | $$\sum_{i=1}^d$$ | $$\sum_{i\in [d]}$$ | 表記を統一 |
 
 
-## 正誤表
-
-* [第1版](https://github.com/iiduka-researches/aco/wiki/Hydrogen)
-* [第2版]
 
 
