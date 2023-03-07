@@ -23,7 +23,7 @@
 |197| +7 | $a \leq 1$ | $a < 1$ | $a=1$のときは収束しないため |
 |219| -8 | A.6.3 | A.6 | 他と統一させる |
 |228| +2 | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle$ | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle_2$ | - |
-|250| +3 | $\frac{c \varepsilon_k (3+c\varepsilon_k)}{1-c \varepsilon_k} \leq \tilde{c}$ | $\frac{c (3+c\varepsilon_k)}{1-c \varepsilon_k} \leq \tilde{c}$ | 指導学生からの指摘 |
+|250| +3 | $\frac{c \varepsilon_k (3+c\varepsilon_k)}{1-c \varepsilon_k} \leq \tilde{c}$ | $\frac{c (3+c\varepsilon_k)}{1-c \varepsilon_k} \leq \tilde{c}$ | - |
 |257| -10 | 定理 5.5.1 | 定理 5.5.3 | - |
 |259| -8 | $\Delta \in \mathbb{N}$ | $\Delta \geq 1$ | - |
 |265| +2 | $\langle \nabla f_0 (\boldsymbol{x}^\star), \boldsymbol{x}_k - \boldsymbol{x}^\star \rangle$ | $\langle \nabla f_0 (\boldsymbol{x}^\star),\boldsymbol{x}^\star - \boldsymbol{x}_k \rangle$ | 証明をするうえで影響はない |
