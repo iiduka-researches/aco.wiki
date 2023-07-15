@@ -21,7 +21,7 @@
 |191| +12 | 式(8.2) | (8.2) | - |
 |197| +6 | $\leq$ | $=$ | - |
 |197| +7 | $a \leq 1$ | $a < 1$ | $a=1$のときは収束しないため |
-|198| +1 | $\|\cdot\|^2$の凸性から | 分散の性質から |  |
+|198| +1 | $\Vert \cdot \Vert^2$の凸性から | 分散の性質から |  |
 |219| -8 | A.6.3 | A.6 | 他と統一させる |
 |228| +2 | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle$ | $\langle \nabla f(\boldsymbol{x}),\boldsymbol{y}-\boldsymbol{x} \rangle_2$ | - |
 |250| +3 | $\frac{c \varepsilon_k (3+c\varepsilon_k)}{1-c \varepsilon_k} \leq \tilde{c}$ | $\frac{c (3+c\varepsilon_k)}{1-c \varepsilon_k} \leq \tilde{c}$ | - |
