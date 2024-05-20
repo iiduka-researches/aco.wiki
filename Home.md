@@ -34,6 +34,7 @@
 |265| +2 | $\langle \nabla f_0 (\boldsymbol{x}^\star), \boldsymbol{x}_k - \boldsymbol{x}^\star \rangle$ | $\langle \nabla f_0 (\boldsymbol{x}^\star),\boldsymbol{x}^\star - \boldsymbol{x}_k \rangle$ | 証明をするうえで影響はない |
 |287| -2 | $$\sum_{i=1}^d$$ | $$\sum_{i\in [d]}$$ | 表記を統一 |
 |288| +7 | $$\sum_{i=1}^d$$ | $$\sum_{i\in [d]}$$ | 表記を統一 |
+|328| -10 | $0$ | $\boldsymbol{0}$ | 証明をするうえで影響はない |
 
 
 
