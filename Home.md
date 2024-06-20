@@ -20,6 +20,7 @@
 |137| -9 | minimization) | minimization problem) | - |
 |154| (6.48) | $-\frac{w_i x^{1-p_i}}{1 - p_i}$ | $\frac{w_i x^{1-p_i}}{1 - p_i}$ | - |
 |170| -3 | $S(\boldsymbol{x}_k)\Vert$ | $S(\boldsymbol{x}_k)\Vert^2$ | - |
+|188| +2 | $z \in \mathbb{R}$ | $z$ | - |
 |191| +12 | 式(8.2) | (8.2) | - |
 |197| +6 | $\leq$ | $=$ | - |
 |197| +7 | $a \leq 1$ | $a < 1$ | $a=1$のときは収束しないため |
