@@ -7,7 +7,7 @@
 | 25| -7 | $\lambda_{\max}(A)$ | $\lambda_{\min}(A)$ | - |
 | 40| +2 | optimiztion | optimization | - |
 | 47| +4 | 有界 | 有界閉凸 | - |
-| 62| -6 | $\alpha$ | $\alpha_k$ | - |
+| 62| -6 | $c_1 \alpha$ | $c_1 \alpha_k$ | - |
 | 90| +5 | $k\in\mathbb{N}$ | $k \geq 1$ | |
 | 90| +6,+7 | $K$ | $K-1$ | $\sum$の添字 |
 |114| -9 | A.3を参照 | A.3参照 | 113頁と統一させる |
