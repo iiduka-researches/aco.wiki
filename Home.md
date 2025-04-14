@@ -22,7 +22,7 @@
 |170| -3 | $S(\boldsymbol{x}_k)\Vert$ | $S(\boldsymbol{x}_k)\Vert^2$ | - |
 |188| +2 | $z \in \mathbb{R}$ | $z$ | - |
 |191| +12 | 式(8.2) | (8.2) | - |
-|197| +6 | $\leq$ | $=$ | - |
+|197| +6 | $\mathbb{E}[\Vert \nabla (\boldsymbol{x}_k) \Vert^2] \leq$ | $\mathbb{E}[\Vert \nabla (\boldsymbol{x}_k) \Vert^2] =$ | - |
 |197| +7 | $a \leq 1$ | $a < 1$ | $a=1$のときは収束しないため |
 |198| +1 | $\Vert \cdot \Vert^2$の凸性から | 分散の性質から |  |
 |219| -8 | A.6.3 | A.6 | 他と統一させる |
